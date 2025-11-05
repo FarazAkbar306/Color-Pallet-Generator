@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Pallet Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Color Pallet Generator</h1>
+
+    <div class="color-container">
+      <div class="color-pallet-container">
+        <div class="color" id="color-1"></div>
+        <div class="hex-code" id="hex-code-1"></div>
+      </div>
+      <div class="color-pallet-container">
+        <div class="color" id="color-2"></div>
+        <div class="hex-code" id="hex-code-2"></div>
+      </div>
+      <div class="color-pallet-container">
+        <div class="color" id="color-3"></div>
+        <div class="hex-code" id="hex-code-3"></div>
+      </div>
+      <div class="color-pallet-container">
+        <div class="color" id="color-4"></div>
+        <div class="hex-code" id="hex-code-4"></div>
+      </div>
+      <div class="color-pallet-container">
+        <div class="color" id="color-5"></div>
+        <div class="hex-code" id="hex-code-5"></div>
+      </div>
+      <div class="color-pallet-container">
+        <div class="color" id="color-6"></div>
+        <div class="hex-code" id="hex-code-6"></div>
+      </div>
+
+    </div>
+
+    <div class="button-generate">
+      <button>Generate</button>
+    </div>
+
+    <div class="select-code-type">
+      <fieldset>
+        <legend>Select the type of code you want</legend>
+        <!-- hex -->
+        <input type="radio" id="hex" name="color_code" value="HEX" checked>
+        <label for="hex">HEX</label><br>
+
+        <!-- rgb -->
+        <input type="radio" id="rgb" name="color_code" value="RGB">
+        <label for="rgb">RGB</label><br>
+
+        <!-- hsl -->
+        <input type="radio" id="hsl" name="color_code" value="HSL">
+        <label for="hsl">HSL</label>
+      </fieldset>
+    </div>
+  </div>
+
+
+  <!-- JS Link -->
+  <script src="script.js">
+
+  </script>
+</body>
+
+</html>
