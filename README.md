@@ -21,7 +21,7 @@ A sleek and responsive web application that generates beautiful color palettes f
 
 - HTML5
 - CSS3
-- JavaScript (Coming soon)
+- JavaScript 
 
 ## 📱 Responsive Design
 
